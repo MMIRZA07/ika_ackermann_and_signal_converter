@@ -1,0 +1,14 @@
+IKA_ACKERMANN_DRIVE DOGRULAMA NOTU
+
+- STM32 hedefi: STM32F407VGT6 / STM32F407G-DISC1
+- CubeIDE proje metadata isimleri IKA_ACKERMANN_DRIVE olarak guncellendi.
+- Debug/Release eski derleme klasorleri paketten cikarildi.
+- Yeni ve degistirilen tum uygulama C dosyalari syntax kontrolunden gecti.
+- USB Host middleware C dosyalari da syntax kontrolunden gecti.
+- TIM4 gaz girisi 1 MHz sayim icin Prescaler=83 olarak hem tim.c hem .ioc icinde ayarlandi.
+- Tek bir HAL_TIM_IC_CaptureCallback vardir ve direksiyon/gaz modullerine dagitim yapar.
+- MCP4728 yazimi calisan ilk projedeki Multi-Write paket yapisini kullanir.
+
+Bu ortamda STM32CubeIDE GNU Arm toolchain ve fiziksel STM32/arac donanimi bulunmadigi icin
+ELF firmware derlemesi ve gercek donanim testi yapilamadi. CubeIDE icinde ilk importtan sonra
+Project > Clean ve Build Project uygulanmalidir. Ilk test tekerler yerden kaldirilmisken yapilmalidir.

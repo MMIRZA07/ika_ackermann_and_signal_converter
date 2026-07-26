@@ -1,0 +1,9 @@
+../Core/Src/drive_signal.c:18:17:pwm_to_dac	3
+../Core/Src/drive_signal.c:40:26:write_all_dac_channels	3
+../Core/Src/drive_signal.c:73:19:DriveSignal_Init	3
+../Core/Src/drive_signal.c:101:19:DriveSignal_Process	9
+../Core/Src/drive_signal.c:140:6:DriveSignal_CaptureCallback	6
+../Core/Src/drive_signal.c:161:10:DriveSignal_GetInputPwmUs	1
+../Core/Src/drive_signal.c:166:10:DriveSignal_GetDacValue	1
+../Core/Src/drive_signal.c:171:9:DriveSignal_IsSignalValid	3
+../Core/Src/drive_signal.c:182:19:DriveSignal_GetLastStatus	1
