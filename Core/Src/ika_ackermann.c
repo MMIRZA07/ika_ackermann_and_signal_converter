@@ -2,7 +2,7 @@
  * IKA Ackermann direksiyon kontrolu
  * STM32F407 / HAL / FPU
  *
- * Bu dosya IKA_ACKERMANN_DRIVE projesindeki Ackermann geometrisini,
+ * Bu dosya ika_ackermann_and_signal_converter projesindeki Ackermann geometrisini,
  * iki lineer aktuator kapali cevrimini, encoder geri beslemesini,
  * stall ve sapma korumalarini korur.
  *

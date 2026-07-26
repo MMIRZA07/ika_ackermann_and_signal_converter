@@ -1,7 +1,7 @@
-IKA_ACKERMANN_DRIVE DOGRULAMA NOTU
+ika_ackermann_and_signal_converter DOGRULAMA NOTU
 
 - STM32 hedefi: STM32F407VGT6 / STM32F407G-DISC1
-- CubeIDE proje metadata isimleri IKA_ACKERMANN_DRIVE olarak guncellendi.
+- CubeIDE proje metadata isimleri ika_ackermann_and_signal_converter olarak guncellendi.
 - Debug/Release eski derleme klasorleri paketten cikarildi.
 - Yeni ve degistirilen tum uygulama C dosyalari syntax kontrolunden gecti.
 - USB Host middleware C dosyalari da syntax kontrolunden gecti.

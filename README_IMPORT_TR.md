@@ -1,9 +1,9 @@
-# IKA_ACKERMANN_DRIVE
+# ika_ackermann_and_signal_converter
 
 Bu proje, iki yuklenen STM32CubeIDE projesinin birlesik halidir:
 
 - `signal-and-ackermann-converter`: Arac uzerinde denendigi belirtilen gaz PWM -> MCP4728 DAC mantigi.
-- `IKA_ACKERMANN_DRIVE`: Ackermann geometri hesabi, iki lineer aktuator, encoder geri beslemesi ve koruma mantigi.
+- `ika_ackermann_and_signal_converter`: Ackermann geometri hesabi, iki lineer aktuator, encoder geri beslemesi ve koruma mantigi.
 
 ## CubeIDE import
 
@@ -11,7 +11,7 @@ Bu proje, iki yuklenen STM32CubeIDE projesinin birlesik halidir:
 2. STM32CubeIDE -> `File > Import...`
 3. `General > Existing Projects into Workspace`
 4. `Select archive file` secip ZIP'i goster.
-5. `IKA_ACKERMANN_DRIVE` projesini secip `Finish` de.
+5. `ika_ackermann_and_signal_converter` projesini secip `Finish` de.
 6. `Project > Clean...`, sonra `Build Project` yap.
 
 ## Pinler
@@ -39,7 +39,7 @@ Tum sistemlerin GND hatlari ortak olmalidir.
 
 ## Birlesimde yapilan kritik duzeltmeler
 
-- `IKA_ACKERMANN_DRIVE` icindeki TIM4 prescaler `0` idi. 1500 us PWM, 16-bit sayaci tasiriyordu. TIM4 artik 1 MHz sayacak sekilde `Prescaler = 83`.
+- `ika_ackermann_and_signal_converter` icindeki TIM4 prescaler `0` idi. 1500 us PWM, 16-bit sayaci tasiriyordu. TIM4 artik 1 MHz sayacak sekilde `Prescaler = 83`.
 - MCP4728 paketi, calisan ilk projedeki 12-byte Multi-Write formatina cevrildi.
 - TIM2 artik sadece sol aktuator encoderidir; gaz PWM girisi TIM4 uzerindedir. Timer cakismasi yoktur.
 - Direksiyon ve gaz PWM timeout kontrolleri ayri tutulur.
@@ -55,7 +55,7 @@ Tum sistemlerin GND hatlari ortak olmalidir.
 - MCP4728 A/B/C/D kanallarinin dordune ayni deger yazilir
 - 100 ms boyunca gecerli gaz PWM gelmezse DAC 0'a cekilir
 
-Bu nedenle ilk projede ileri/geri hangi motor surucu analog giris davranisiyla calisiyorsa, ayni davranis bu projede de korunmustur. IKA_ACKERMANN_DRIVE icindeki denenmemis DIR pinli ve elektronik diferansiyel gaz bolumu varsayilan akistan cikarilmistir; Ackermann burada direksiyon geometrisini ve aktuatorleri kontrol eder.
+Bu nedenle ilk projede ileri/geri hangi motor surucu analog giris davranisiyla calisiyorsa, ayni davranis bu projede de korunmustur. ika_ackermann_and_signal_converter icindeki denenmemis DIR pinli ve elektronik diferansiyel gaz bolumu varsayilan akistan cikarilmistir; Ackermann burada direksiyon geometrisini ve aktuatorleri kontrol eder.
 
 ## Ilk testte izlenecek debug degiskenleri
 
